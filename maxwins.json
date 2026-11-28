@@ -1,7 +1,15 @@
 {
-  "misAJour": "2026-11-28T20:43:28.716253+00:00",
-  "compte": 169,
+  "misAJour": "2026-11-28T21:10:58.257115+00:00",
+  "compte": 167,
   "maxwins": [
+    {
+      "jeu": "Wanted Dead or a Wild",
+      "multiplicateur": 12500.0,
+      "plafond": 12500.0,
+      "achat": 200.0,
+      "date": "2026-11-28T21:10:51Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=30390742182"
+    },
     {
       "jeu": "Magic Piggy",
       "multiplicateur": 7500.0,
@@ -1329,30 +1337,6 @@
       "achat": 50.0,
       "date": "2026-10-17T11:55:10Z",
       "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29743149103"
-    },
-    {
-      "jeu": "RIP City",
-      "multiplicateur": 12500.0,
-      "plafond": 12500.0,
-      "achat": 3.0,
-      "date": "2026-10-17T03:10:35Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29738965900"
-    },
-    {
-      "jeu": "Fist of Destruction MegaMultiplier",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 1.0,
-      "date": "2026-10-17T01:42:05Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=shuffle_casino&roundid=12013630498140"
-    },
-    {
-      "jeu": "The Jade Path Hold & Win",
-      "multiplicateur": 2500.0,
-      "plafond": 2500.0,
-      "achat": 100.0,
-      "date": "2026-10-16T19:50:21Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29732839456"
     }
   ]
 }
