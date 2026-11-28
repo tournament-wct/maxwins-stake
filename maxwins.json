@@ -1,7 +1,15 @@
 {
-  "misAJour": "2026-11-28T20:30:25.941199200+00:00",
-  "compte": 168,
+  "misAJour": "2026-11-28T20:43:28.716253+00:00",
+  "compte": 169,
   "maxwins": [
+    {
+      "jeu": "Magic Piggy",
+      "multiplicateur": 7500.0,
+      "plafond": 7500.0,
+      "achat": 1.0,
+      "date": "2026-11-28T20:43:06Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=30390292853"
+    },
     {
       "jeu": "Slayers Inc",
       "multiplicateur": 15000.0,
