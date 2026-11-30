@@ -1,7 +1,15 @@
 {
-  "misAJour": "2026-11-30T01:11:25.375951+00:00",
-  "compte": 169,
+  "misAJour": "2026-11-30T07:17:42.215465200+00:00",
+  "compte": 166,
   "maxwins": [
+    {
+      "jeu": "Ghost Vision",
+      "multiplicateur": 10000.0,
+      "plafond": 10000.0,
+      "achat": 200.0,
+      "date": "2026-11-30T07:17:24Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=30411512413"
+    },
     {
       "jeu": "Hand of Anubis",
       "multiplicateur": 10000.0,
@@ -1321,38 +1329,6 @@
       "achat": 500.0,
       "date": "2026-10-17T19:34:06Z",
       "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29750296278"
-    },
-    {
-      "jeu": "SixSixSix",
-      "multiplicateur": 16666.0,
-      "plafond": 16666.0,
-      "achat": 250.0,
-      "date": "2026-10-17T19:15:38Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29749992369"
-    },
-    {
-      "jeu": "Stormforged",
-      "multiplicateur": 12500.0,
-      "plafond": 12500.0,
-      "achat": 200.0,
-      "date": "2026-10-17T18:32:14Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29749225310"
-    },
-    {
-      "jeu": "Fist of Destruction MegaMultiplier",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 3.0,
-      "date": "2026-10-17T15:59:53Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=shuffle_casino&roundid=12013637874893"
-    },
-    {
-      "jeu": "Le Catcher",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 50.0,
-      "date": "2026-10-17T11:55:10Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29743149103"
     }
   ]
 }
