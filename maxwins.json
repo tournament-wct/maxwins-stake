@@ -1,7 +1,15 @@
 {
-  "misAJour": "2026-12-01T12:40:45.809002900+00:00",
+  "misAJour": "2026-12-01T13:03:36.838690400+00:00",
   "compte": 163,
   "maxwins": [
+    {
+      "jeu": "Wanted Dead or a Wild",
+      "multiplicateur": 12500.0,
+      "plafond": 12500.0,
+      "achat": 1.0,
+      "date": "2026-12-01T13:03:23Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=30431804986"
+    },
     {
       "jeu": "Donny Dough",
       "multiplicateur": 10000.0,
@@ -1297,14 +1305,6 @@
       "achat": 250.0,
       "date": "2026-10-18T04:20:38Z",
       "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29756821602"
-    },
-    {
-      "jeu": "SixSixSix",
-      "multiplicateur": 16666.0,
-      "plafond": 16666.0,
-      "achat": 250.0,
-      "date": "2026-10-18T03:41:09Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29756510778"
     }
   ]
 }
