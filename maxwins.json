@@ -1,7 +1,15 @@
 {
-  "misAJour": "2026-12-01T13:03:36.838690400+00:00",
-  "compte": 163,
+  "misAJour": "2026-12-01T16:25:18.544324300+00:00",
+  "compte": 157,
   "maxwins": [
+    {
+      "jeu": "Wanted Dead or a Wild",
+      "multiplicateur": 12500.0,
+      "plafond": 12500.0,
+      "achat": 200.0,
+      "date": "2026-12-01T16:24:54Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=30434856343"
+    },
     {
       "jeu": "Wanted Dead or a Wild",
       "multiplicateur": 12500.0,
@@ -1249,62 +1257,6 @@
       "achat": 1.0,
       "date": "2026-10-18T22:07:18Z",
       "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29767765108"
-    },
-    {
-      "jeu": "Eternal Duel",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 1000.0,
-      "date": "2026-10-18T21:05:38Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=shuffle_casino&roundid=12013655038782"
-    },
-    {
-      "jeu": "Sun Princess",
-      "multiplicateur": 10000.0,
-      "plafond": 10000.0,
-      "achat": 50.0,
-      "date": "2026-10-18T20:32:51Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29766398435"
-    },
-    {
-      "jeu": "Life And Death",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 60.0,
-      "date": "2026-10-18T19:26:04Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29765480125"
-    },
-    {
-      "jeu": "Hot Ross",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 1000.0,
-      "date": "2026-10-18T17:22:50Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=shuffle_casino&roundid=12013652481229"
-    },
-    {
-      "jeu": "Eternal Duel",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 1000.0,
-      "date": "2026-10-18T16:21:32Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=shuffle_casino&roundid=12013651791799"
-    },
-    {
-      "jeu": "Miami Mayhem",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 300.0,
-      "date": "2026-10-18T05:10:00Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29757176822"
-    },
-    {
-      "jeu": "Le Bandit",
-      "multiplicateur": 10000.0,
-      "plafond": 10000.0,
-      "achat": 250.0,
-      "date": "2026-10-18T04:20:38Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29756821602"
     }
   ]
 }
