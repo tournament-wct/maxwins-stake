@@ -1,7 +1,15 @@
 {
-  "misAJour": "2026-12-01T16:25:18.544324300+00:00",
-  "compte": 157,
+  "misAJour": "2026-12-04T01:23:57.883536400+00:00",
+  "compte": 160,
   "maxwins": [
+    {
+      "jeu": "Le Catcher",
+      "multiplicateur": 15000.0,
+      "plafond": 15000.0,
+      "achat": 500.0,
+      "date": "2026-12-04T01:23:44Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=30476038520"
+    },
     {
       "jeu": "Wanted Dead or a Wild",
       "multiplicateur": 12500.0,
@@ -1257,6 +1265,22 @@
       "achat": 1.0,
       "date": "2026-10-18T22:07:18Z",
       "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29767765108"
+    },
+    {
+      "jeu": "Eternal Duel",
+      "multiplicateur": 15000.0,
+      "plafond": 15000.0,
+      "achat": 1000.0,
+      "date": "2026-10-18T21:05:38Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=shuffle_casino&roundid=12013655038782"
+    },
+    {
+      "jeu": "Sun Princess",
+      "multiplicateur": 10000.0,
+      "plafond": 10000.0,
+      "achat": 50.0,
+      "date": "2026-10-18T20:32:51Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29766398435"
     }
   ]
 }
