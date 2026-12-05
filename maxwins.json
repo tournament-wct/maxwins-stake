@@ -1,7 +1,15 @@
 {
-  "misAJour": "2026-12-05T11:56:31.696820100+00:00",
-  "compte": 158,
+  "misAJour": "2026-12-05T13:39:27.508615100+00:00",
+  "compte": 156,
   "maxwins": [
+    {
+      "jeu": "Le Prechaun",
+      "multiplicateur": 15000.0,
+      "plafond": 15000.0,
+      "achat": 500.0,
+      "date": "2026-12-05T13:39:09Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=30500369119"
+    },
     {
       "jeu": "Le Prechaun",
       "multiplicateur": 15000.0,
@@ -1241,30 +1249,6 @@
       "achat": 250.0,
       "date": "2026-10-20T08:02:48Z",
       "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29786786895"
-    },
-    {
-      "jeu": "Coffee Dealer",
-      "multiplicateur": 10000.0,
-      "plafond": 10000.0,
-      "achat": 200.0,
-      "date": "2026-10-20T07:24:20Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29786503354"
-    },
-    {
-      "jeu": "Coffee Dealer",
-      "multiplicateur": 10000.0,
-      "plafond": 10000.0,
-      "achat": 3.0,
-      "date": "2026-10-20T03:21:35Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29784964917"
-    },
-    {
-      "jeu": "Le Catcher",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 500.0,
-      "date": "2026-10-19T23:21:00Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29782865460"
     }
   ]
 }
