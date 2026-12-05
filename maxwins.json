@@ -1,7 +1,15 @@
 {
-  "misAJour": "2026-12-05T11:42:20.614732600+00:00",
+  "misAJour": "2026-12-05T11:56:31.696820100+00:00",
   "compte": 158,
   "maxwins": [
+    {
+      "jeu": "Le Prechaun",
+      "multiplicateur": 15000.0,
+      "plafond": 15000.0,
+      "achat": 500.0,
+      "date": "2026-12-05T11:56:24Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=30498985734"
+    },
     {
       "jeu": "Le Prechaun",
       "multiplicateur": 15000.0,
@@ -1257,14 +1265,6 @@
       "achat": 500.0,
       "date": "2026-10-19T23:21:00Z",
       "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29782865460"
-    },
-    {
-      "jeu": "Le Fisherman",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 500.0,
-      "date": "2026-10-19T21:29:39Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29781244909"
     }
   ]
 }
