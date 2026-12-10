@@ -1,7 +1,15 @@
 {
-  "misAJour": "2026-12-10T20:47:36.863561500+00:00",
+  "misAJour": "2026-12-10T21:03:03.436259700+00:00",
   "compte": 152,
   "maxwins": [
+    {
+      "jeu": "Jaws Of Justice",
+      "multiplicateur": 10000.0,
+      "plafond": 10000.0,
+      "achat": 100.0,
+      "date": "2026-12-10T21:02:41Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=30580626010"
+    },
     {
       "jeu": "Dork Unit",
       "multiplicateur": 10000.0,
@@ -1209,14 +1217,6 @@
       "achat": 3.0,
       "date": "2026-10-22T05:43:21Z",
       "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29815449148"
-    },
-    {
-      "jeu": "Le Prechaun",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 500.0,
-      "date": "2026-10-22T00:23:13Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29812580804"
     }
   ]
 }
