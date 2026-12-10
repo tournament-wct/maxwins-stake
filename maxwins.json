@@ -1,7 +1,15 @@
 {
-  "misAJour": "2026-12-10T19:18:53.575683900+00:00",
-  "compte": 153,
+  "misAJour": "2026-12-10T20:47:36.863561500+00:00",
+  "compte": 152,
   "maxwins": [
+    {
+      "jeu": "Dork Unit",
+      "multiplicateur": 10000.0,
+      "plafond": 10000.0,
+      "achat": 3.0,
+      "date": "2026-12-10T20:47:12Z",
+      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=30580181329"
+    },
     {
       "jeu": "Le Pharaoh",
       "multiplicateur": 15000.0,
@@ -1209,22 +1217,6 @@
       "achat": 500.0,
       "date": "2026-10-22T00:23:13Z",
       "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29812580804"
-    },
-    {
-      "jeu": "Coffee Dealer",
-      "multiplicateur": 10000.0,
-      "plafond": 10000.0,
-      "achat": 200.0,
-      "date": "2026-10-21T20:40:37Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29809235853"
-    },
-    {
-      "jeu": "Le Fisherman",
-      "multiplicateur": 15000.0,
-      "plafond": 15000.0,
-      "achat": 500.0,
-      "date": "2026-10-21T18:56:37Z",
-      "replay": "https://replay.hacksawgaming.com/?partner=stake&roundid=29807754001"
     }
   ]
 }
